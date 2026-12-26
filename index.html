@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Mover</title>
+<meta name="description" content="Arrange real-size furniture on a floor plan before you lift anything, with walkway and door-swing checks.">
+<meta property="og:title" content="Room Mover">
+<meta property="og:description" content="Arrange real-size furniture on a floor plan before you lift anything, with walkway and door-swing checks.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/room-mover/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/room-mover/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1E5AA8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Room Mover</h1><div><button class="b" id="tape" aria-pressed="false">Tape measure</button><button class="b" id="unit">Switch to metric</button><button class="b" id="reset">Empty room</button></div></header>
+<nav class="cat" id="cat" aria-label="Furniture"></nav><main class="stage"><svg id="p" role="application" aria-label="Floor plan"></svg></main>
+<aside class="side"><section id="sel"></section><section><h2>Room</h2><div id="room" style="display:grid;gap:8px;margin-top:8px"></div></section><section><h2>Checks</h2><ul id="chk"></ul></section></aside>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
